@@ -34,7 +34,7 @@ export default function Home() {
               Dummy Project
             </p>
             <h1 className="text-lg font-semibold tracking-tight">
-              Test Project
+              내 마음대로 yarn으로 설치했지롱
             </h1>
           </div>
           <div className="rounded-full bg-emerald-400/15 px-4 py-2 text-sm text-emerald-200 ring-1 ring-emerald-300/20">
@@ -59,6 +59,12 @@ export default function Home() {
             </div>
 
             <div className="flex flex-col gap-4 sm:flex-row">
+              <a
+                className="inline-flex items-center justify-center rounded-full bg-cyan-300 px-6 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-200"
+                href="/launch-desk"
+              >
+                Open launch desk
+              </a>
               <a
                 className="inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-100"
                 href="https://nextjs.org/docs"
