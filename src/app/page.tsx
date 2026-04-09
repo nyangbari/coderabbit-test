@@ -60,6 +60,12 @@ export default function Home() {
 
             <div className="flex flex-col gap-4 sm:flex-row">
               <a
+                className="inline-flex items-center justify-center rounded-full bg-cyan-300 px-6 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-200"
+                href="/shadcn-demo"
+              >
+                Open shadcn demo
+              </a>
+              <a
                 className="inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-100"
                 href="https://nextjs.org/docs"
                 target="_blank"
