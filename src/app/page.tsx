@@ -34,7 +34,7 @@ export default function Home() {
               Dummy Project
             </p>
             <h1 className="text-lg font-semibold tracking-tight">
-              Test Project
+              내 마음대로 yarn으로 설치했지롱
             </h1>
           </div>
           <div className="rounded-full bg-emerald-400/15 px-4 py-2 text-sm text-emerald-200 ring-1 ring-emerald-300/20">
